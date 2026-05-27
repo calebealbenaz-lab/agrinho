@@ -1,0 +1,279 @@
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="groundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B6F47;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Sky -->
+  <rect width="1200" height="500" fill="url(#skyGradient)"/>
+  
+  <!-- Sun -->
+  <circle cx="1050" cy="80" r="50" fill="#FFD700" opacity="0.9"/>
+  <circle cx="1050" cy="80" r="55" fill="#FFA500" opacity="0.3"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="200" cy="100" rx="60" ry="30" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="150" cy="110" rx="40" ry="25" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="250" cy="105" rx="45" ry="28" fill="#FFFFFF" opacity="0.75"/>
+  
+  <ellipse cx="900" cy="150" rx="50" ry="28" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="860" cy="160" rx="35" ry="22" fill="#FFFFFF" opacity="0.6"/>
+  <ellipse cx="940" cy="155" rx="40" ry="25" fill="#FFFFFF" opacity="0.65"/>
+  
+  <!-- Ground -->
+  <rect y="500" width="1200" height="300" fill="url(#groundGradient)"/>
+  
+  <!-- Background Trees (left) -->
+  <g opacity="0.7">
+    <!-- Tree trunk -->
+    <rect x="80" y="350" width="25" height="120" fill="#6B4423"/>
+    <!-- Tree foliage -->
+    <circle cx="92.5" cy="320" r="70" fill="#2D5016"/>
+    <circle cx="50" cy="350" r="50" fill="#2D5016"/>
+    <circle cx="135" cy="350" r="50" fill="#2D5016"/>
+  </g>
+  
+  <!-- Background Trees (right) -->
+  <g opacity="0.7">
+    <!-- Tree trunk -->
+    <rect x="1080" y="360" width="30" height="110" fill="#6B4423"/>
+    <!-- Tree foliage -->
+    <circle cx="1095" cy="330" r="75" fill="#2D5016"/>
+    <circle cx="1050" cy="365" r="55" fill="#2D5016"/>
+    <circle cx="1140" cy="365" r="55" fill="#2D5016"/>
+  </g>
+  
+  <!-- Left Crops (corn) -->
+  <g id="cornfield-left">
+    <!-- Corn stalks -->
+    <line x1="250" y1="520" x2="250" y2="580" stroke="#228B22" stroke-width="3"/>
+    <polygon points="240,560 250,570 260,560" fill="#FFD700"/>
+    
+    <line x1="300" y1="530" x2="300" y2="590" stroke="#228B22" stroke-width="3"/>
+    <polygon points="290,570 300,580 310,570" fill="#FFD700"/>
+    
+    <line x1="350" y1="525" x2="350" y2="585" stroke="#228B22" stroke-width="3"/>
+    <polygon points="340,565 350,575 360,565" fill="#FFD700"/>
+    
+    <line x1="200" y1="535" x2="200" y2="595" stroke="#228B22" stroke-width="3"/>
+    <polygon points="190,575 200,585 210,575" fill="#FFD700"/>
+  </g>
+  
+  <!-- Right Crops (wheat/grain) -->
+  <g id="wheatfield-right">
+    <line x1="900" y1="540" x2="895" y2="600" stroke="#DAA520" stroke-width="2"/>
+    <path d="M 895 600 Q 890 595 885 600" stroke="#DAA520" stroke-width="1.5" fill="none"/>
+    
+    <line x1="950" y1="545" x2="945" y2="605" stroke="#DAA520" stroke-width="2"/>
+    <path d="M 945 605 Q 940 600 935 605" stroke="#DAA520" stroke-width="1.5" fill="none"/>
+    
+    <line x1="1000" y1="540" x2="995" y2="600" stroke="#DAA520" stroke-width="2"/>
+    <path d="M 995 600 Q 990 595 985 600" stroke="#DAA520" stroke-width="1.5" fill="none"/>
+    
+    <line x1="850" y1="550" x2="845" y2="610" stroke="#DAA520" stroke-width="2"/>
+    <path d="M 845 610 Q 840 605 835 610" stroke="#DAA520" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- Main Tractor (half buried) -->
+  <g id="tractor" filter="url(#shadow)">
+    <!-- Tractor body (red) -->
+    <rect x="500" y="480" width="200" height="100" rx="10" fill="#DC143C"/>
+    <!-- Cabin (darker red) -->
+    <rect x="560" y="450" width="80" height="50" rx="5" fill="#8B0000"/>
+    <!-- Cabin window -->
+    <rect x="575" y="460" width="20" height="20" fill="#87CEEB" opacity="0.6"/>
+    <rect x="610" y="460" width="20" height="20" fill="#87CEEB" opacity="0.6"/>
+    
+    <!-- Back wheels (large) -->
+    <circle cx="550" cy="600" r="35" fill="#2F4F4F"/>
+    <circle cx="550" cy="600" r="30" fill="#404040"/>
+    <circle cx="550" cy="600" r="25" fill="#2F4F4F"/>
+    <!-- Wheel rim details -->
+    <circle cx="550" cy="600" r="25" fill="none" stroke="#696969" stroke-width="2"/>
+    <line x1="550" y1="575" x2="550" y2="625" stroke="#696969" stroke-width="1"/>
+    <line x1="525" y1="600" x2="575" y2="600" stroke="#696969" stroke-width="1"/>
+    <line x1="535" y1="585" x2="565" y2="615" stroke="#696969" stroke-width="1"/>
+    <line x1="535" y1="615" x2="565" y2="585" stroke="#696969" stroke-width="1"/>
+    
+    <!-- Front wheels (smaller) -->
+    <circle cx="720" cy="590" r="28" fill="#2F4F4F"/>
+    <circle cx="720" cy="590" r="23" fill="#404040"/>
+    <circle cx="720" cy="590" r="18" fill="#2F4F4F"/>
+    <!-- Wheel rim details -->
+    <circle cx="720" cy="590" r="18" fill="none" stroke="#696969" stroke-width="1.5"/>
+    <line x1="720" y1="572" x2="720" y2="608" stroke="#696969" stroke-width="1"/>
+    <line x1="702" y1="590" x2="738" y2="590" stroke="#696969" stroke-width="1"/>
+    
+    <!-- Engine/Exhaust pipe -->
+    <rect x="720" y="470" width="15" height="30" fill="#8B4513" rx="3"/>
+    <circle cx="727.5" cy="465" r="4" fill="#696969"/>
+  </g>
+  
+  <!-- Plants and Flowers Growing on Tractor -->
+  <!-- Tall sunflower on cabin -->
+  <g id="sunflower-1">
+    <line x1="600" y1="450" x2="600" y2="380" stroke="#228B22" stroke-width="3"/>
+    <circle cx="600" cy="370" r="20" fill="#FFD700"/>
+    <circle cx="585" cy="375" r="8" fill="#FFA500"/>
+    <circle cx="615" cy="375" r="8" fill="#FFA500"/>
+    <circle cx="590" cy="360" r="8" fill="#FFA500"/>
+    <circle cx="610" cy="360" r="8" fill="#FFA500"/>
+    <circle cx="600" cy="350" r="8" fill="#FFA500"/>
+    <circle cx="600" cy="370" r="12" fill="#8B4513"/>
+  </g>
+  
+  <!-- Red flowers on tractor body -->
+  <g id="red-flowers">
+    <!-- Flower 1 -->
+    <g transform="translate(530, 500)">
+      <line x1="0" y1="0" x2="0" y2="-25" stroke="#228B22" stroke-width="2"/>
+      <circle cx="0" cy="-25" r="12" fill="#FF69B4"/>
+      <circle cx="-8" cy="-30" r="6" fill="#FF1493"/>
+      <circle cx="8" cy="-30" r="6" fill="#FF1493"/>
+      <circle cx="-8" cy="-20" r="6" fill="#FF1493"/>
+      <circle cx="8" cy="-20" r="6" fill="#FF1493"/>
+      <circle cx="0" cy="-25" r="4" fill="#FFD700"/>
+    </g>
+    
+    <!-- Flower 2 -->
+    <g transform="translate(680, 510)">
+      <line x1="0" y1="0" x2="0" y2="-20" stroke="#228B22" stroke-width="2"/>
+      <circle cx="0" cy="-20" r="10" fill="#FF69B4"/>
+      <circle cx="-6" cy="-25" r="5" fill="#FF1493"/>
+      <circle cx="6" cy="-25" r="5" fill="#FF1493"/>
+      <circle cx="-6" cy="-15" r="5" fill="#FF1493"/>
+      <circle cx="6" cy="-15" r="5" fill="#FF1493"/>
+      <circle cx="0" cy="-20" r="3" fill="#FFD700"/>
+    </g>
+  </g>
+  
+  <!-- Purple flowers -->
+  <g id="purple-flowers">
+    <g transform="translate(560, 520)">
+      <line x1="0" y1="0" x2="-5" y2="-22" stroke="#228B22" stroke-width="2"/>
+      <circle cx="-5" cy="-22" r="8" fill="#9370DB"/>
+      <circle cx="-8" cy="-28" r="4" fill="#9370DB"/>
+      <circle cx="-2" cy="-28" r="4" fill="#9370DB"/>
+      <circle cx="-10" cy="-20" r="4" fill="#9370DB"/>
+      <circle cx="0" cy="-20" r="4" fill="#9370DB"/>
+      <circle cx="-5" cy="-22" r="2" fill="#FFD700"/>
+    </g>
+    
+    <g transform="translate(700, 530)">
+      <line x1="0" y1="0" x2="8" y2="-18" stroke="#228B22" stroke-width="2"/>
+      <circle cx="8" cy="-18" r="7" fill="#9370DB"/>
+      <circle cx="4" cy="-24" r="4" fill="#9370DB"/>
+      <circle cx="12" cy="-24" r="4" fill="#9370DB"/>
+      <circle cx="8" cy="-18" r="2" fill="#FFD700"/>
+    </g>
+  </g>
+  
+  <!-- Green vegetation crawling on tractor -->
+  <g id="vines">
+    <!-- Vine 1 -->
+    <path d="M 510 550 Q 520 540 530 535" stroke="#228B22" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="515" cy="545" r="3" fill="#32CD32"/>
+    <circle cx="522" cy="540" r="3" fill="#32CD32"/>
+    
+    <!-- Vine 2 -->
+    <path d="M 690 560 Q 680 545 670 535" stroke="#228B22" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="685" cy="553" r="3" fill="#32CD32"/>
+    <circle cx="677" cy="542" r="3" fill="#32CD32"/>
+  </g>
+  
+  <!-- Butterfly on flowers -->
+  <g id="butterfly">
+    <g transform="translate(630, 420)">
+      <ellipse cx="-5" cy="0" rx="6" ry="8" fill="#FF6347"/>
+      <ellipse cx="5" cy="0" rx="6" ry="8" fill="#FF6347"/>
+      <ellipse cx="-5" cy="0" rx="3" ry="5" fill="#FFD700" opacity="0.6"/>
+      <ellipse cx="5" cy="0" rx="3" ry="5" fill="#FFD700" opacity="0.6"/>
+      <circle cx="0" cy="0" r="2" fill="#000"/>
+    </g>
+  </g>
+  
+  <!-- Green bush/plants to the left of tractor -->
+  <g id="left-bush">
+    <circle cx="420" cy="540" r="35" fill="#228B22"/>
+    <circle cx="390" cy="550" r="30" fill="#228B22"/>
+    <circle cx="410" cy="570" r="25" fill="#228B22"/>
+    <circle cx="440" cy="555" r="28" fill="#2E8B57"/>
+    <!-- Flowers on bush -->
+    <circle cx="420" cy="525" r="5" fill="#FF69B4"/>
+    <circle cx="400" cy="540" r="5" fill="#FFD700"/>
+  </g>
+  
+  <!-- Green bush to the right of tractor -->
+  <g id="right-bush">
+    <circle cx="800" cy="560" r="38" fill="#228B22"/>
+    <circle cx="770" cy="570" r="32" fill="#228B22"/>
+    <circle cx="790" cy="590" r="28" fill="#228B22"/>
+    <circle cx="830" cy="575" r="30" fill="#2E8B57"/>
+    <!-- Flowers on bush -->
+    <circle cx="800" cy="540" r="5" fill="#FF1493"/>
+    <circle cx="820" cy="560" r="5" fill="#9370DB"/>
+  </g>
+  
+  <!-- Educational signs -->
+  <!-- Sign 1: Sustainable Agriculture -->
+  <g id="sign-1">
+    <rect x="100" y="380" width="150" height="80" rx="5" fill="#FFFACD" stroke="#8B4513" stroke-width="3"/>
+    <line x1="175" y1="320" x2="175" y2="380" stroke="#8B4513" stroke-width="4"/>
+    <text x="175" y="410" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#228B22">
+      Agricultura
+    </text>
+    <text x="175" y="430" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#228B22">
+      Sustentável
+    </text>
+  </g>
+  
+  <!-- Sign 2: Respect Nature -->
+  <g id="sign-2">
+    <rect x="950" y="400" width="130" height="70" rx="5" fill="#FFB6C1" stroke="#8B4513" stroke-width="3"/>
+    <line x1="1015" y1="345" x2="1015" y2="400" stroke="#8B4513" stroke-width="4"/>
+    <text x="1015" y="425" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#8B0000">
+      Respeitar
+    </text>
+    <text x="1015" y="445" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#8B0000">
+      a Natureza
+    </text>
+  </g>
+  
+  <!-- Soil layers showing tractor burial -->
+  <g id="soil-effect" opacity="0.4">
+    <rect y="580" width="1200" height="15" fill="#8B6F47"/>
+    <rect y="595" width="1200" height="15" fill="#654321"/>
+    <rect y="610" width="1200" height="15" fill="#4A2511"/>
+  </g>
+  
+  <!-- Bee -->
+  <g id="bee">
+    <g transform="translate(550, 350)">
+      <ellipse cx="0" cy="0" rx="8" ry="12" fill="#FFD700"/>
+      <rect x="-8" y="-4" width="16" height="8" fill="#000" opacity="0.3"/>
+      <circle cx="0" cy="0" r="3" fill="#000"/>
+      <!-- Wings -->
+      <ellipse cx="-6" cy="-8" rx="5" ry="8" fill="#87CEEB" opacity="0.6"/>
+      <ellipse cx="6" cy="-8" rx="5" ry="8" fill="#87CEEB" opacity="0.6"/>
+    </g>
+  </g>
+  
+  <!-- Title -->
+  <text x="600" y="40" font-family="Arial, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#228B22">
+    AGRINHO - Agricultura Sustentável
+  </text>
+  <text x="600" y="70" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#8B4513">
+    Educação e Inovação no Campo
+  </text>
+</svg>
